@@ -1,0 +1,17 @@
+{
+  "status": "consistent",
+  "referenceDomainPoints": 231,
+  "referenceMismatchPoints": 220,
+  "firstMismatch": {
+    "counterexample": [
+      1,
+      0
+    ],
+    "expected": "800",
+    "actual": "900"
+  },
+  "scope": "Independent reference arithmetic and public report consistency; not independent compiler execution.",
+  "mode": "archived",
+  "sourceSha256": "69a1f6fb1a544e3b31fc26e755780ecff8060b8db5ae3f09e908e16039a9f901",
+  "negativeReportChecks": 6
+}
