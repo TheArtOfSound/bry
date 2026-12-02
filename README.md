@@ -2,40 +2,35 @@
 
 **A programming language and research project for verifiably controlled computation.**
 
-Developed under Qira LLC · [Project website](https://imagineqira.com/code/)
-
-## Why BRY exists
+Developed under Qira LLC · [Project website](https://imagineqira.com/code/) · [Public research note](research/RESEARCH-NOTE-001.md)
 
 Software is becoming easier to generate and modify. Establishing that it behaves as intended remains a separate engineering challenge.
 
-BRY explores a programming model in which computational behavior, explicit constraints and verification are central to the development process. Its research objective is to make supported software behavior easier to inspect, evaluate and control.
+BRY explores a programming model in which computational behavior, explicit constraints and verification are central to the development process.
 
 **AI proposes. BRY evaluates.**
 
+## Start here
+
+| Resource | Purpose |
+| --- | --- |
+| [Research note 001](research/RESEARCH-NOTE-001.md) | Preliminary research problem, experiment, interpretation and limitations |
+| [Reproduce the quote experiment](experiments/quote/README.md) | Public source, accepted/refused reports and independent arithmetic checker |
+| [Related work](research/RELATED-WORK.md) | Initial technical landscape and prior-work questions |
+| [Evaluation protocol](research/EVALUATION.md) | Matched comparisons and falsifiable success criteria |
+| [Public provenance](ORIGINS.md) | Dated, verified public milestones |
+| [Review agenda](REVIEW.md) | Invitation for rigorous external criticism |
+
 ## Project status
 
-BRY is experimental. This repository is the public project index, established on December 2, 2026. It is not yet a public compiler distribution or an independently validated research release.
+BRY is experimental. This repository is the public project index, established on December 2, 2026. It contains a small reproducible public experiment and preliminary research documentation, not a complete compiler distribution.
 
-| Area | Public status |
-| --- | --- |
-| Programming language and execution architecture | Experimental development |
-| Verification of supported computations | Research in progress |
-| Independent comparative evaluation | Not yet published here |
-| Public compiler and reproducible test distribution | Not yet released here |
-| Production security certification | Not established |
+A public quote example reports acceptance across 231 declared input pairs and refusal of a conflicting reference at (1,0). The included checker independently reproduces the arithmetic and checks the reports, not the compiler. The reports are unsigned.
 
 BRY does not claim universal program correctness, superiority to established languages, or suitability for safety-critical use.
 
 ## Independent review
 
-We welcome technically rigorous criticism, especially from programming language, compiler, formal methods and software security practitioners.
+We welcome technically rigorous criticism from programming-language, compiler, formal-methods and software-security practitioners. Use [repository issues](https://github.com/TheArtOfSound/bry/issues) for public discussion, questions and non-sensitive feedback.
 
-See [Review agenda](REVIEW.md) for the questions we want independent reviewers to examine. Use repository issues for public discussion, questions and non-sensitive feedback.
-
-Please distinguish hypotheses from demonstrated results. We intend to publish selected reproducible evidence after reviewing its disclosure and licensing status.
-
-## Attribution and availability
-
-BRY is a Qira LLC project. This repository records its public identity; its initial publication does not establish patentability, exclusive rights to computational methods or scientific priority over prior research.
-
-The full engineering repository, unreleased research and commercial infrastructure are not included. See [Rights and disclosure](RIGHTS.md) and [Security](SECURITY.md).
+The full engineering repository, unreleased research and commercial infrastructure are not included. See [Rights and disclosure](RIGHTS.md), [Security](SECURITY.md) and [citation metadata](CITATION.cff). Public attribution is not patent protection or a claim of scientific priority.

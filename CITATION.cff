@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If referencing this preliminary public research repository, cite the specific commit and note its experimental status."
+title: "BRY: Verifiably Controlled Computation"
+authors:
+  - name: "Qira LLC"
+type: software
+repository-code: "https://github.com/TheArtOfSound/bry"
+url: "https://imagineqira.com/code/"
+abstract: "Public research index, preliminary notes and a bounded computational demonstration. Not a complete compiler distribution or independent security certification."

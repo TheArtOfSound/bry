@@ -1,0 +1,27 @@
+{
+  "schema": "bry.assurance.report.v1",
+  "compilerSha256": "b4012701bfa3f8a01a0ac419935e538a6d1103793b4a98a9a366571244ff82ad",
+  "sourceSha256": "69a1f6fb1a544e3b31fc26e755780ecff8060b8db5ae3f09e908e16039a9f901",
+  "referenceSha256": "d47ed62b4dc5615b2a1e46ede6a56dc88d5d45bc5a4d7d8765249b17b49f2bc7",
+  "issuedAt": "2026-12-02T12:35:45.998Z",
+  "accepted": false,
+  "checks": [],
+  "limitations": [
+    "Not an independent security audit or certification.",
+    "No claim that the application meets unstated requirements.",
+    "Application records and transactions are runtime-validated, not exhaustively verified.",
+    "Authentication, deployment infrastructure, privacy and host runtime security are outside this report.",
+    "Hashes identify inputs and compiler bytes; this unsigned report is not a cryptographic attestation."
+  ],
+  "refusal": {
+    "phase": "oracle",
+    "error": "OUTPUT_MISMATCH at (1, 0): expected 800, got 900",
+    "line": null,
+    "counterexample": [
+      1,
+      0
+    ],
+    "expected": "800",
+    "actual": "900"
+  }
+}

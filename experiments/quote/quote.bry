@@ -1,0 +1,12 @@
+site "Clear Glass"
+theme sand
+route home "Estimate"
+heading "Window cleaning"
+input a "Windows" 0 20 4
+input b "Screens" 0 10 2
+output = a*900+b*300
+field a
+field b
+result "Estimate" money
+reset "Reset"
+end

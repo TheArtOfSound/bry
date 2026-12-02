@@ -1,0 +1,31 @@
+{
+  "schema": "bry.assurance.report.v1",
+  "compilerSha256": "b4012701bfa3f8a01a0ac419935e538a6d1103793b4a98a9a366571244ff82ad",
+  "sourceSha256": "69a1f6fb1a544e3b31fc26e755780ecff8060b8db5ae3f09e908e16039a9f901",
+  "referenceSha256": "a9275220199578b85ce4fde15e4821423dd9012d6b074a2132b437c42e91a8a0",
+  "issuedAt": "2026-12-02T12:35:45.981Z",
+  "accepted": true,
+  "checks": [
+    {
+      "kind": "structure",
+      "status": "accepted",
+      "routes": 1,
+      "sourceBytes": 206
+    },
+    {
+      "kind": "arithmetic",
+      "route": "home",
+      "status": "exhaustive-reference-match",
+      "checkedInputs": 231,
+      "coverage": "EXHAUSTIVE_GRID_ORACLE"
+    }
+  ],
+  "limitations": [
+    "Not an independent security audit or certification.",
+    "No claim that the application meets unstated requirements.",
+    "Application records and transactions are runtime-validated, not exhaustively verified.",
+    "Authentication, deployment infrastructure, privacy and host runtime security are outside this report.",
+    "Hashes identify inputs and compiler bytes; this unsigned report is not a cryptographic attestation."
+  ],
+  "application": "Clear Glass"
+}
